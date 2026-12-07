@@ -11,7 +11,7 @@ Static website for Andrew Trask's thesis "Attribution-Based Control in AI System
 - Pure HTML/CSS/JavaScript — no frameworks, no build system, no package manager
 - MathJax (CDN) for LaTeX equation rendering
 - Google Fonts (Source Serif 4)
-- Analytics: Google Analytics + Plausible
+- Analytics: Plausible only (Google Analytics removed so the team opt-out covers everything)
 
 ## Running Locally
 
